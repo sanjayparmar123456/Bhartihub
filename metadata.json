@@ -1,0 +1,6 @@
+{
+  "name": "BhartiHub",
+  "description": "Indian Government Jobs and Competitive Exam App with AI Eligibility and Career Assistant",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
